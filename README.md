@@ -50,7 +50,7 @@ git clone --recursive <repo-url>   # submodules: forge-std + OpenZeppelin
 cd solidity-p2p-lending
 
 forge build      # compile
-forge test       # run the suite (21 tests)
+forge test       # run the suite (41 unit tests + 2 invariant checks)
 forge test -vvv  # with traces
 ```
 
@@ -115,7 +115,7 @@ The dead, duplicated `CollateralManager.sol` was removed; `LendingPool.liquidate
 
 ## VND stablecoin version — what changed vs the ETH build
 
-This branch makes the **loan asset a VND-pegged stablecoin** instead of native ETH:
+v1 makes the **loan asset a VND-pegged stablecoin** instead of native ETH:
 
 - **VNDD is the loan unit.** Lenders `approve` + `deposit` VNDD (no longer `payable`); borrowers receive
   VNDD; repay and liquidation are paid in VNDD via `transferFrom` (so the borrower/liquidator `approve`
