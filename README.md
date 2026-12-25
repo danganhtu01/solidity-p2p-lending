@@ -1,5 +1,7 @@
 # solidity-p2p-lending
 
+> **Stopped: no work on the code since 8 June 2026.** It is kept for its history and has no successor.
+
 An **Aave-style, over-collateralized peer-to-pool lending protocol**, written in Solidity as a learning
 project and ported to **Foundry**. The **loan asset is VNDD**, a stablecoin pegged to the Vietnamese
 Dong (VND): lenders supply VNDD and receive an interest-bearing receipt token (`aVND`); borrowers post
